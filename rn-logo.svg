@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="512" height="512" class="rn-svg b">
+<defs>
+<radialGradient id="bgb" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#1E5BFF" stop-opacity=".55"/><stop offset=".6" stop-color="#061040"/><stop offset="1" stop-color="#020722"/></radialGradient>
+<filter id="gb" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="6" result="a"/><feGaussianBlur stdDeviation="18" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="a"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<circle cx="300" cy="300" r="290" fill="url(#bgb)"/>
+<circle cx="300" cy="300" r="282" fill="none" stroke="#19B5FF" stroke-width="5" filter="url(#gb)"/>
+<g fill="none" stroke="#19B5FF" stroke-opacity=".12" stroke-width="1.5"><circle cx="300" cy="300" r="250"/><circle cx="300" cy="300" r="225"/><circle cx="300" cy="300" r="200"/></g>
+<g class="rn-mono" transform="translate(300 300) scale(1.12) translate(-301 -302)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path class="tube" d="M180 445 V160 H285 A72 72 0 0 1 285 304 H228 L422 445 V200" stroke="#9BE3FF" stroke-width="44" filter="url(#gb)"/>
+<path d="M180 445 V160 H285 A72 72 0 0 1 285 304 H228 L422 445 V200" stroke="#03092A" stroke-width="22"/>
+<path class="core" d="M180 445 V160 H285 A72 72 0 0 1 285 304 H228 L422 445 V200" stroke="#19B5FF" stroke-width="22" stroke-opacity=".25" filter="url(#gb)"/>
+</g>
+</svg>
